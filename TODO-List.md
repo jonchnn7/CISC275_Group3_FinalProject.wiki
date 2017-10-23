@@ -12,7 +12,7 @@ Create Inventory Class (Thomas)
 
 Build Inventory (Thomas)
 
-Build Title Screen (Ryan)
+~~Build Title Screen (Ryan)~~
 
 Create Tutorial
 
